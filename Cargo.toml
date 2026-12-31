@@ -1,0 +1,13 @@
+[package]
+name = "global-logistics-rust"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "离线识别国内及全球快递运单号，按优先级返回候选承运商"
+license = "MIT"
+repository = "https://github.com/aox-lei/global-logistics-rust"
+readme = "README.md"
+include = ["src/**", "tests/**", "examples/**", "README.md", "LICENSE", "NOTICE.md"]
+
+[dependencies]
+regex = "1"
